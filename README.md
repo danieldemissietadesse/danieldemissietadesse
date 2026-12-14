@@ -1,22 +1,29 @@
 # Daniel Demissie
 
-I build software that helps people understand a decision and check the records behind it. My work spans business software, machine learning and distributed systems. I previously worked on the Galileo Project as an undergraduate research intern at Harvard College Observatory’s Institute for Theory and Computation.
+I build software for local businesses and study how machines learn from sound and experience. At Harvard College Observatory’s Institute for Theory and Computation, I worked on acoustic data and model evaluation for the Galileo Project.
 
-**[See selected work](https://danieldemissie.com/work/)** · [Take the short tour](https://danieldemissie.com/work/operations/) · [Watch a 48-second delivery review](https://danieldemissie.com/work/locallens.mp4)
+**[Take the three-project tour](https://danieldemissie.com/work/operations/)** · [All nine projects](https://danieldemissie.com/work/) · [48-second delivery walkthrough](https://danieldemissie.com/work/locallens.mp4)
 
-## Try the software
+## Start on the shop floor
 
-All eight examples open without an account. Each repository includes setup instructions, tests and a description of what the example can demonstrate.
+A drawing changed, a photo is missing and a repeat order is waiting. I built the [Corello.ai Custom Demo](https://danieldemissie.com/showcase/corello-custom-demo/?view=handoff&role=quality&compareTo=pending) independently to explore how a manufacturing team might use the same records across shifts. Switch from the quality desk to estimating, change the quantity to 48 and trace the calculation back to the quote.
+
+[![Quality handoff for a fictional repeat order](https://raw.githubusercontent.com/danieldemissietadesse/selected-work/main/site/images/corello-custom-demo.jpg)](https://danieldemissie.com/showcase/corello-custom-demo/?view=handoff&role=quality&compareTo=pending)
+
+## Try the projects
+
+Every demo opens without an account. Each repository includes setup instructions, tests and the limits of the example.
 
 | Project | Try it | Source |
 | --- | --- | --- |
-| LocalLens | [Settle a shortage across three businesses](https://danieldemissie.com/showcase/locallens-orders/) | [Order engine](https://github.com/danieldemissietadesse/locallens-orders) |
-| Inspection Desk | [Check a manufacturing order against five inspection records](https://danieldemissie.com/showcase/inspection-desk/?scenario=inspection) | [Document retrieval and rules](https://github.com/danieldemissietadesse/inspection-desk) |
-| Betoch | [Find out who can authorize a repair](https://danieldemissie.com/showcase/betoch-approvals/) | [Approval API](https://github.com/danieldemissietadesse/betoch-approvals) |
-| Hilm | [Post an idea and vote from another seat](https://danieldemissie.com/showcase/hilm-studio/) | [Recovered mobile screens and browser reconstruction](https://github.com/danieldemissietadesse/hilm-studio) |
-| Galileo Audio Lab | [Compare two models on a speaker held out of training](https://danieldemissie.com/showcase/galileo-audio-lab/) | [Independent speech benchmark](https://github.com/danieldemissietadesse/galileo-audio-lab) |
-| Vervet | [Watch a site fail and rejoin a private network](https://danieldemissie.com/showcase/vervet-regtest/) | [Bitcoin Core regtest controller](https://github.com/danieldemissietadesse/vervet-regtest) |
-| Asymmetric | [Trace conflicting shipment reports](https://danieldemissie.com/showcase/asymmetric-lab/) | [Graph and event log](https://github.com/danieldemissietadesse/asymmetric-lab) |
+| Corello.ai Custom Demo | [Compare two inspection records](https://danieldemissie.com/showcase/corello-custom-demo/?view=handoff&role=quality&compareTo=pending) | [Shift handoff API](https://github.com/danieldemissietadesse/corello-custom-demo) |
+| LocalLens | [Negotiate a three-business agreement](https://danieldemissie.com/showcase/locallens-orders/) | [Persistent business agents](https://github.com/danieldemissietadesse/locallens-orders) |
+| Helm · Idea Bank | [Give value to a word, phrase or whole idea](https://danieldemissie.com/showcase/hilm-studio/) | [Token index and original Hilm screens](https://github.com/danieldemissietadesse/hilm-studio) |
+| Betoch | [Route a maintenance issue to the right owner](https://danieldemissie.com/showcase/betoch-approvals/) | [AI-native property management](https://github.com/danieldemissietadesse/betoch-approvals) |
+| Galileo Audio Lab | [Hear a flyover and compare acoustic models](https://danieldemissie.com/showcase/galileo-audio-lab/) | [PyTorch, TensorFlow and AudioSet](https://github.com/danieldemissietadesse/galileo-audio-lab) |
+| Asymmetric | [See what blocks a simulated trade](https://danieldemissie.com/showcase/asymmetric-lab/) | [Trading system and risk controls](https://github.com/danieldemissietadesse/asymmetric-lab) |
+| Vervet | [Watch a node rejoin a private network](https://danieldemissie.com/showcase/vervet-regtest/) | [Bitcoin Core regtest controller](https://github.com/danieldemissietadesse/vervet-regtest) |
+| Updraft | [Race a glider against a neural pilot](https://danieldemissie.com/showcase/updraft-cnn/) | [Convolutional Double DQN](https://github.com/danieldemissietadesse/updraft-cnn) |
 | Campus Exchange | [Try both sides of a student marketplace](https://campus-exchange-4323b.web.app/) | [Next.js, Express and Firebase](https://github.com/danieldemissietadesse/campus-exchange) |
 
 ## Elsewhere
